@@ -11,7 +11,6 @@ namespace hh::needle {
     public:
         virtual void BeginRendering() = 0;
         virtual RenderingCommandList* EndRendering() = 0;
-        virtual bool ExecuteRendering(RenderingCommandList* commandList) = 0;
         virtual bool UnkFunc1() = 0; // before render
         virtual bool UnkFunc2() = 0; // after render
         virtual uint32_t UnkFunc3() = 0;
@@ -32,7 +31,6 @@ namespace hh::needle {
         virtual void DrawIndexedInstancedIndirect(NeedleRefcountResource* bufferForArgs, unsigned int alignedByteOffsetForArgs) = 0;
         virtual void Draw(unsigned int vertexCount, unsigned int startVertexLocation) = 0;
         virtual void Dispatch(unsigned int threadGroupCountX, unsigned int threadGroupCountY, unsigned int threadGroupCountZ) = 0;
-        virtual void DispatchIndirect(NeedleRefcountResource* bufferForArgs, unsigned int alignedByteOffsetForArgs) = 0;
         virtual void SetShaderObject(const ShaderObject* shaderObject, const InstanceParameterContainerData** ipcd, unsigned int unkParam1, const unsigned char* unkParam2, unsigned int unkParam3) = 0;
         virtual void SetPrimitiveTopology(PrimitiveTopology primitiveTopology) = 0;
         virtual void ResetShaderResource() = 0;
@@ -45,16 +43,6 @@ namespace hh::needle {
         virtual void InvalidateStatus() = 0;
         virtual void SetVertexBuffer(unsigned int startSlot, const SourceBufferSetting* sourceBufferSetting, unsigned int numBuffers) = 0;
         virtual void SetIndexBuffer(const IndexBuffer* indexBuffer, unsigned int offset) = 0;
-        virtual void DoNothing1() = 0;
-        virtual void DoNothing2() = 0;
-        virtual void SetPixelShader(PixelShader* shader) = 0;
-        virtual void SetComputeShader(ComputeShader* shader) = 0;
-        virtual void DoNothing3() = 0;
-        virtual void SetVertexBufferDirect() = 0;
-        virtual void SetIndexBufferDirect() = 0;
-        virtual void SetConstantBufferDirect() = 0;
-        virtual void SetRegularBufferDirect() = 0;
-        virtual void SetShaderConstantMemory(ShaderStage shaderStage, unsigned int slot, const void* data, size_t size) = 0;
         virtual void SetShaderParameterFloat(CNameIDObject* parameterName, const float* data, unsigned int count) = 0;
         virtual void SetShaderParameterInt(CNameIDObject* parameterName, const float* data, unsigned int count) = 0;
         virtual void SetShaderParameterBool(CNameIDObject* parameterName, const float* data, unsigned int count) = 0;
@@ -69,7 +57,6 @@ namespace hh::needle {
         virtual void UnkFunc54() = 0;
         virtual void SetDepthEnable(bool enabled) = 0;
         virtual void SetDepthWriteEnable(bool enabled) = 0;
-        virtual void SetDepthComparisonFunc(ComparisonFunc comparisonFunc) = 0;
         virtual void SetTwoSidedStencil(bool unkParam1, ComparisonFunc comparisonFunc1, int unkParam21, unsigned int unkParam31, StencilOp stencilOp11, StencilOp stencilOp12, StencilOp stencilOp13, unsigned int unkParam41, ComparisonFunc comparisonFunc2, int unkParam22, unsigned int unkParam32, StencilOp stencilOp21, StencilOp stencilOp22, StencilOp stencilOp23, unsigned int unkParam42) = 0;
         virtual void SetStencil(bool unkParam1, ComparisonFunc comparisonFunc, int unkParam2, unsigned int unkParam3, StencilOp stencilOp1, StencilOp stencilOp2, StencilOp stencilOp3, unsigned int unkParam4) = 0;
         virtual void SetColorWriteEnable(bool enabled) = 0;
@@ -89,7 +76,6 @@ namespace hh::needle {
         virtual void ClearRenderTarget(const RenderTarget* renderTarget, const float (&colorRGBA)[4]) = 0;
         virtual void ClearDepthStencil(const DepthStencil* depthStencil, unsigned int clearFlags, float depth, unsigned char stencil) = 0;
         virtual void SetUnorderedAccessViews(const UnorderedAccessViewsSetting& unorderedAccessViewsSetting) = 0;
-        virtual uint64_t UnkFunc77() = 0;
         virtual void ClearUnorderedAccessViewFloat(const UnorderedAccessView* uav, const float (&values)[4]) = 0;
         virtual void ClearUnorderedAccessViewUint(const UnorderedAccessView* uav, const unsigned int (&values)[4]) = 0;
         virtual void Resolve(const NeedleRefcountResource* srcResource, unsigned int srcLevel, NeedleRefcountResource* dstResource, unsigned int dstLevel) = 0;
@@ -106,7 +92,6 @@ namespace hh::needle {
         virtual void Unmap(const NeedleRefcountResource* resource, const SRawImageInfo* rawImageInfo) = 0;
         virtual void UpdateResource(const NeedleRefcountResource* resource, unsigned int level, const Box& box, const SRawImageInfo rawImageInfo) = 0;
         virtual uint64_t UnkFunc93() = 0;
-        virtual uint64_t UnkFunc94() = 0;
         virtual uint64_t UnkFunc95() = 0;
         virtual uint64_t UnkFunc96() = 0;
         virtual uint64_t UnkFunc97() = 0;

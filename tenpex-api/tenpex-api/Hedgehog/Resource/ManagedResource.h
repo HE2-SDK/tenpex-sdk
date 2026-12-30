@@ -42,7 +42,9 @@ namespace hh::fnd {
 
         ManagedResource(csl::fnd::IAllocator* pAllocator);
 
-        inline const char* GetName() const;
+        inline const char* GetName() const {
+            return name.c_str();
+        }
 
         inline const ResourceTypeInfo& GetClass() const {
             return *resourceTypeInfo;

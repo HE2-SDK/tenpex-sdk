@@ -15,17 +15,18 @@ namespace hh::needle::ImplDX11 {
         virtual void* UnkFunc3() override;
         virtual uint64_t UnkFunc4() override;
         virtual uint64_t UnkFunc5() override;
-        virtual bool ResizeBuffers(unsigned int* width, unsigned int* height) override;
         virtual uint64_t UnkFunc7() override;
-        virtual void SetFullScreenState(bool fullscreen) override;
-        virtual bool GetFullScreenState() override;
+        virtual bool ResizeBuffers(unsigned int* width, unsigned int* height) override;
         virtual uint64_t UnkFunc10() override;
         virtual uint64_t UnkFunc11() override;
         virtual uint64_t UnkFunc12() override;
-        virtual RenderTarget* GetBackBuffer(unsigned int id) override;
+        virtual void SetFullScreenState(bool fullscreen) override;
+        virtual bool GetFullScreenState() override;
         virtual uint64_t UnkFunc14() override;
         virtual uint64_t UnkFunc15() override;
         virtual uint64_t UnkFunc16() override {}
+        virtual RenderTarget* GetBackBuffer(unsigned int id) override;
+        virtual int64_t Present() override;
         virtual uint64_t UnkFunc17() override;
         virtual uint64_t UnkFunc18() override;
         virtual bool Present(unsigned int flags) override;

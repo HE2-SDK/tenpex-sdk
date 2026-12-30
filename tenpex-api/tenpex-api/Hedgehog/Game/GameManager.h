@@ -153,11 +153,11 @@ namespace hh::game
 		// not sure if this is a layer listener or a gameobject listener, but 0x20 is called when object added to layer
 		csl::ut::MoveArray<GameObjectListener*> gameObjectListeners;
 		csl::ut::MoveArray<ComponentListener*> componentListeners;
-		csl::ut::MoveArray<ObjectOperationListener*> objectOperationListeners;
 		csl::ut::MoveArray<ObjectUpdateListener*> objectUpdateListeners{ pAllocator };
 		csl::ut::MoveArray<GamePauseListener*> gamePauseListeners{ pAllocator };
 		csl::ut::MoveArray<GameStepListener*> gameStepListeners{ pAllocator };
 		csl::ut::MoveArray<GameUpdateListener*> gameUpdateListeners{ pAllocator };
+		csl::ut::MoveArray<ObjectOperationListener*> objectOperationListeners;
 		uint32_t unk50; // See GameManagerCallbackUtil::FirePostShutdownObject
 		uint32_t unk50b;
 		uint32_t unk51;
@@ -173,7 +173,9 @@ namespace hh::game
 		virtual void PostResourceReloadCallback(fnd::ManagedResource* resource) override;
 
 		static GameManager* instance;
-		static GameManager* GetInstance();
+		inline static GameManager* GetInstance() {
+			return RESOLVE_STATIC_VARIABLE(instance);
+		}
 
 		//template <typename T>
 		//T* GetService()

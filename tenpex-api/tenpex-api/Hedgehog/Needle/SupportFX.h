@@ -72,6 +72,7 @@ namespace hh::needle {
         PixelShader* pixelShaders[128];
         ComputeShader* computeShaders[128];
         void* unk6a[5];
+        SFXAllocator sfxAllocator;
         RenderingDevice* renderingDevice;
         VertexShader* commonVertexShader;
         VertexShader* zPrepassSimpleVertexShader;
@@ -83,8 +84,8 @@ namespace hh::needle {
         ShaderObject* zPrepassSimpleShaderObject;
         ShaderObject* zPrepassSimplePTShaderObject;
         ShaderListInfo* shaderListInfo;
-        int64_t unk9;
         DisplaySwapDevice* swapDevice;
+        int64_t unk9;
         intrusive_ptr<RenderManager> renderManager;
         intrusive_ptr<PBRModelInstanceRenderer> modelInstanceRenderer;
         void* unk10_4;

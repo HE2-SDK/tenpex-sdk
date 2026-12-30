@@ -9,8 +9,6 @@ namespace hh::fw {
 
     class FrameworkWin32;
     class WindowD3D11 : public Window, public WindowD3D11UnkListener {
-        csl::ut::MoveArray<void*> unk101;
-        csl::ut::MoveArray<void*> unk102;
         uint8_t unk103;
         uint64_t unk104;
         FrameworkWin32* framework;

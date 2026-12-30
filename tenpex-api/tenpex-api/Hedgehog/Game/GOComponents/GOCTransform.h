@@ -34,7 +34,10 @@ namespace hh::game {
 
         void Setup(const SetupInfo& setupInfo);
         void SetInheritedFlags(Flag flags);
-        void SetLocalTransform(const csl::math::Transform& transform);
+        inline void SetLocalTransform(const csl::math::Transform& transform) {
+            this->transform = transform;
+            frame->SetLocalTransform(transform);
+        }
         void SetLocalTranslation(const csl::math::Vector3& position);
         void SetLocalRotation(const csl::math::Quaternion& rotation);
         void SetLocalTranslationAndRotation(const csl::math::Vector3& position, const csl::math::Quaternion& rotation);

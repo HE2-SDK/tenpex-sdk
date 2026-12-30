@@ -15,8 +15,7 @@ namespace hh::needle {
 
     class RenderingDevice : public TNeedleRefcountResource<NEEDLE_RESOURCE_RENDERING_DEVICE, NeedleRefcountResource> {
     public:
-        virtual RenderingDeviceContext* CreateDeviceContext(unsigned int maybeId) = 0;
-        virtual void* UnkFunc9() = 0;
+        //virtual RenderingDeviceContext* CreateDeviceContext(unsigned int maybeId) = 0;
         virtual void OtherCreateDeviceContext() = 0; // CreateDeviceDispatch?
         virtual Texture* CreateTexture(const TextureCreationInfo& creationInfo) = 0;
         virtual Texture* CreateTextureView(const TextureViewCreationInfo& creationInfo, NeedleRefcountResource* resource) = 0;
@@ -28,8 +27,6 @@ namespace hh::needle {
         virtual Buffer* CreateVertexBuffer(const BufferCreationInfo& creationInfo) = 0;
         virtual Buffer* CreateIndexBuffer(const BufferCreationInfo& creationInfo) = 0;
         virtual bool CreateVertexLayout(const SInputElement* inputElement, uint32_t unkParam, VertexLayout** vertexLayout) = 0;
-        virtual void UnkFunc20() = 0;
-        virtual void UnkFunc21() = 0;
         virtual VertexShader* CreateVertexShader(const void* data, size_t size) = 0;
         virtual PixelShader* CreatePixelShader(const void* data, size_t size) = 0;
         virtual ComputeShader* CreateComputeShader(const void* data, size_t size) = 0;

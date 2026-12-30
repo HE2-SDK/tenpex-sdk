@@ -8,6 +8,8 @@ namespace hh::fnd {
         FilePathResolver* filePathResolver;
         csl::ut::InplaceMoveArray<void*, 1> unk3;
         csl::ut::StringMap<void*> resourcesByName;
+        int64_t unk0;
+        int64_t unk1;
         csl::ut::MoveArray<ManagedResource*> resources;
         csl::fnd::Mutex mutex;
     public:

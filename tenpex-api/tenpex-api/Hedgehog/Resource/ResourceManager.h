@@ -1,7 +1,7 @@
 #pragma once
 
 namespace hh::fnd {
-    class ResourceManager : public fnd::BaseObject, public TagResourceContainerListener, public csl::fnd::Singleton<ResourceManager> {
+    class ResourceManager : public fnd::BaseObject, public csl::fnd::Singleton<ResourceManager> {
     public:
         class Listener {
         public:
@@ -22,15 +22,13 @@ namespace hh::fnd {
     private:
         csl::ut::MoveArray<DynamicResourceContainer*> resourceContainers;
         UnpackedResourceContainer unpackedResourceContainer;
+        void* unk0;
+        void* unk1;
         csl::ut::PointerMap<const ResourceTypeInfo*, uint32_t> resourceContainerIndexByTypeInfo;
-        TagResourceContainer tagResourceContainer;
         csl::ut::MoveArray<Listener*> listeners;
         csl::ut::MoveArray<ResourceListener*> resourceListeners;
         void* unk7;
         void* unk8;
-        ResourceCriticalSection* resourceCriticalSection;
-        csl::ut::MoveArray<ManagedResource*> addedResources;
-        csl::fnd::Mutex mutex;
 
     public:
         void AddResource(hh::fnd::ManagedResource* resource);
@@ -51,9 +49,6 @@ namespace hh::fnd {
         }
         void AddResourceListener(ResourceListener* listener, const hh::fnd::ResourceTypeInfo* typeInfo);
         void RemoveResourceListener(ResourceListener* listener, const hh::fnd::ResourceTypeInfo* typeInfo);
-
-        virtual void RMRU1L_UnkFunc1(uint64_t unkParam1, uint64_t unkParam2) override;
-        virtual void RMRU1L_UnkFunc2(uint64_t unkParam1, uint64_t unkParam2) override;
 
         const csl::ut::MoveArray<ManagedResource*>& GetResourcesByTypeInfo(const ResourceTypeInfo* typeInfo);
         csl::ut::MoveArray<DynamicResourceContainer*>& GetResourceContainers() {

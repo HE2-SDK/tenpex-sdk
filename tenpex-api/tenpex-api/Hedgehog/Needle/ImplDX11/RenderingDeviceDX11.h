@@ -15,8 +15,7 @@ namespace hh::needle::ImplDX11 {
 
         virtual void* QueryResource(size_t id) override;
         virtual const void* QueryResource(size_t id) const override;
-        virtual RenderingDeviceContextDX11* CreateDeviceContext(unsigned int maybeId) override;
-        virtual void* UnkFunc9() override;
+        //virtual RenderingDeviceContextDX11* CreateDeviceContext(unsigned int maybeId) override;
         virtual void OtherCreateDeviceContext() override; // CreateDeviceDispatch?
         virtual Texture* CreateTexture(const TextureCreationInfo& creationInfo) override;
         virtual Texture* CreateTextureView(const TextureViewCreationInfo& creationInfo, NeedleRefcountResource* resource) override;
@@ -28,8 +27,6 @@ namespace hh::needle::ImplDX11 {
         virtual Buffer* CreateVertexBuffer(const BufferCreationInfo& creationInfo) override;
         virtual Buffer* CreateIndexBuffer(const BufferCreationInfo& creationInfo) override;
         virtual bool CreateVertexLayout(const SInputElement* inputElement, uint32_t unkParam, VertexLayout** vertexLayout) override;
-        virtual void UnkFunc20() override {}
-        virtual void UnkFunc21() override {}
         virtual VertexShader* CreateVertexShader(const void* data, size_t size) override;
         virtual PixelShader* CreatePixelShader(const void* data, size_t size) override;
         virtual ComputeShader* CreateComputeShader(const void* data, size_t size) override;

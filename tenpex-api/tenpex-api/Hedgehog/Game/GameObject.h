@@ -117,7 +117,6 @@ namespace hh::game
 		uint32_t componentsMessageMask{};
 		csl::ut::MoveArray<GOComponent*> componentsByUpdatingPhase[3];
 		csl::ut::MoveArray<fnd::Handle<GameObject>> children;
-		Unk1 deferredComponentAdditions;
 
 		WorldObjectStatus* status;
 		const GameObjectClass* objectClass;

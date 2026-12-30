@@ -92,7 +92,9 @@ namespace csl::geom {
 		math::Vector3 max{ 0.0f, 0.0f, 0.0f };
 
 		static Aabb Transform(const math::Matrix34& matrix, const Aabb& aabb);
-		math::Vector3 Center() const;
+		inline math::Vector3 Center() const {
+			return (max + min) / 2;
+		}
 		bool Intersect(const Aabb& aabb) const;
 		math::Vector3 Extent() const;
 		float DistanceSq(const math::Vector3& point, math::Vector3* distanceByAxis) const;

@@ -49,6 +49,6 @@ namespace hh::gfx {
             OnGOCVisualEvent(GOCVisualEvent::WORLD_MATRIX_UPDATED, 0, 0);
         }
 
-        GOCOMPONENT_CLASS_DECLARATION(GOCVisualTransformed)
+        GOCOMPONENT_CLASS_DECLARATION_INLINE_GETCLASS(GOCVisualTransformed)
     };
 }

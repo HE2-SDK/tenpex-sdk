@@ -67,8 +67,8 @@ namespace hh::fnd {
 
         csl::ut::InplaceMoveArray<Item, 32> items;
 
-        DEFAULT_CREATE_FUNC(FileSet);
-        ~FileSet();
+        inline FileSet(csl::fnd::IAllocator* allocator) : items{ allocator } {}
+        ~FileSet() = default;
 
         void AddItem(const csl::ut::String& path);
         void UpdateItem(Item& item, const char* path);

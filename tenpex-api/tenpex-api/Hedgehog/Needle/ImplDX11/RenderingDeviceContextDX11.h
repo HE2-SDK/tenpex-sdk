@@ -15,7 +15,6 @@ namespace hh::needle::ImplDX11 {
         virtual const void* QueryResource(size_t id) const override;
         virtual void BeginRendering() override;
         virtual RenderingCommandList* EndRendering() override;
-        virtual bool ExecuteRendering(RenderingCommandList* commandList) override;
         virtual bool UnkFunc1() override { return true; }
         virtual bool UnkFunc2() override { return true; }
         virtual uint32_t UnkFunc3() override;
@@ -36,7 +35,6 @@ namespace hh::needle::ImplDX11 {
         virtual void DrawIndexedInstancedIndirect(NeedleRefcountResource* bufferForArgs, unsigned int alignedByteOffsetForArgs) override;
         virtual void Draw(unsigned int vertexCount, unsigned int startVertexLocation) override;
         virtual void Dispatch(unsigned int threadGroupCountX, unsigned int threadGroupCountY, unsigned int threadGroupCountZ) override;
-        virtual void DispatchIndirect(NeedleRefcountResource* bufferForArgs, unsigned int alignedByteOffsetForArgs) override;
         virtual void SetShaderObject(const ShaderObject* shaderObject, const InstanceParameterContainerData** ipcd, unsigned int unkParam1, const unsigned char* unkParam2, unsigned int unkParam3) override;
         virtual void SetPrimitiveTopology(PrimitiveTopology primitiveTopology) override;
         virtual void ResetShaderResource() override;
@@ -49,16 +47,6 @@ namespace hh::needle::ImplDX11 {
         virtual void InvalidateStatus() override;
         virtual void SetVertexBuffer(unsigned int startSlot, const SourceBufferSetting* sourceBufferSetting, unsigned int numBuffers) override;
         virtual void SetIndexBuffer(const IndexBuffer* indexBuffer, unsigned int offset) override;
-        virtual void DoNothing1() override;
-        virtual void DoNothing2() override;
-        virtual void SetPixelShader(::hh::needle::PixelShader* shader) override;
-        virtual void SetComputeShader(::hh::needle::ComputeShader* shader) override;
-        virtual void DoNothing3() override {}
-        virtual void SetVertexBufferDirect() override;
-        virtual void SetIndexBufferDirect() override;
-        virtual void SetConstantBufferDirect() override;
-        virtual void SetRegularBufferDirect() override;
-        virtual void SetShaderConstantMemory(ShaderStage shaderStage, unsigned int slot, const void* data, size_t size) override;
         virtual void SetShaderParameterFloat(CNameIDObject* parameterName, const float* data, unsigned int count) override;
         virtual void SetShaderParameterInt(CNameIDObject* parameterName, const float* data, unsigned int count) override;
         virtual void SetShaderParameterBool(CNameIDObject* parameterName, const float* data, unsigned int count) override;
@@ -73,7 +61,6 @@ namespace hh::needle::ImplDX11 {
         virtual void UnkFunc54() override;
         virtual void SetDepthEnable(bool enabled) override;
         virtual void SetDepthWriteEnable(bool enabled) override;
-        virtual void SetDepthComparisonFunc(ComparisonFunc comparisonFunc) override;
         virtual void SetTwoSidedStencil(bool unkParam1, ComparisonFunc comparisonFunc1, int unkParam21, unsigned int unkParam31, StencilOp stencilOp11, StencilOp stencilOp12, StencilOp stencilOp13, unsigned int unkParam41, ComparisonFunc comparisonFunc2, int unkParam22, unsigned int unkParam32, StencilOp stencilOp21, StencilOp stencilOp22, StencilOp stencilOp23, unsigned int unkParam42) override;
         virtual void SetStencil(bool unkParam1, ComparisonFunc comparisonFunc, int unkParam2, unsigned int unkParam3, StencilOp stencilOp1, StencilOp stencilOp2, StencilOp stencilOp3, unsigned int unkParam4) override;
         virtual void SetColorWriteEnable(bool enabled) override;
@@ -93,7 +80,6 @@ namespace hh::needle::ImplDX11 {
         virtual void ClearRenderTarget(const RenderTarget* renderTarget, const float (&colorRGBA)[4]) override;
         virtual void ClearDepthStencil(const DepthStencil* depthStencil, unsigned int clearFlags, float depth, unsigned char stencil) override;
         virtual void SetUnorderedAccessViews(const UnorderedAccessViewsSetting& unorderedAccessViewsSetting) override;
-        virtual uint64_t UnkFunc77() override;
         virtual void ClearUnorderedAccessViewFloat(const ::hh::needle::UnorderedAccessView* uav, const float (&values)[4]) override;
         virtual void ClearUnorderedAccessViewUint(const ::hh::needle::UnorderedAccessView* uav, const unsigned int (&values)[4]) override;
         virtual void Resolve(const NeedleRefcountResource* srcResource, unsigned int srcLevel, NeedleRefcountResource* dstResource, unsigned int dstLevel) override;
@@ -110,7 +96,6 @@ namespace hh::needle::ImplDX11 {
         virtual void Unmap(const NeedleRefcountResource* resource, const SRawImageInfo* rawImageInfo) override;
         virtual void UpdateResource(const NeedleRefcountResource* resource, unsigned int level, const Box& box, const SRawImageInfo rawImageInfo) override;
         virtual uint64_t UnkFunc93() override;
-        virtual uint64_t UnkFunc94() override;
         virtual uint64_t UnkFunc95() override;
         virtual uint64_t UnkFunc96() override;
         virtual uint64_t UnkFunc97() override;

@@ -2,7 +2,10 @@
 
 #include <cstdlib>
 
-extern "C" void* PPT2SDK_GetAddress(void* address);
+extern "C" {
+	extern void* TenpexSDK_GetAddress(void* address);
+	extern size_t moduleOffset;
+}
 
 namespace tenpexsdk {
 	//namespace internal {
@@ -38,13 +41,19 @@ namespace tenpexsdk {
 	//	return out_addr.typed;
 	//}
 
+	inline static size_t GetAbsolute(size_t addr) {
+		return moduleOffset + addr;
+	}
+
 	template<typename T>
 	T GetAddress(T target) {
-		void* r = PPT2SDK_GetAddress((void*&)target);
+		void* r = TenpexSDK_GetAddress((void*)target);
 		return (T&)r;
 	}
 }
 
 #define RESOLVE_STATIC_VARIABLE(x) (*tenpexsdk::GetAddress(&x))
+#define GET_ABSOLUTE(x) tenpexsdk::GetAbsolute(x)
+#define INITIALIZE_BASE() moduleOffset = (size_t)GetModuleHandleA(NULL)
 
 #include <tenpex-api/tenpex-api.h>
