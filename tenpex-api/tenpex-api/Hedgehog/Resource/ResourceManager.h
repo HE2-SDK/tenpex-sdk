@@ -8,8 +8,6 @@ namespace hh::fnd {
             virtual ~Listener() = default;
             virtual void ResourceAddedCallback(ManagedResource* resource) {}
             virtual void ResourceRemovedCallback(ManagedResource* resource) {}
-            virtual void Unk1UnkFunc1Callback(ManagedResource* resource) {}
-            virtual void Unk1UnkFunc2Callback(ManagedResource* resource) {}
         };
 
         class ResourceListener {
@@ -18,6 +16,11 @@ namespace hh::fnd {
             virtual void ResourceLoadedCallback(ManagedResource* resource) {}
             virtual void ResourceUnloadedCallback(ManagedResource* resource) {}
         };
+        
+        struct ResourceListenerSet {
+            ResourceListener* listener;
+            const ResourceTypeInfo* typeInfo;    
+        };
 
     private:
         csl::ut::MoveArray<DynamicResourceContainer*> resourceContainers;
@@ -25,10 +28,10 @@ namespace hh::fnd {
         void* unk0;
         void* unk1;
         csl::ut::PointerMap<const ResourceTypeInfo*, uint32_t> resourceContainerIndexByTypeInfo;
-        csl::ut::MoveArray<Listener*> listeners;
-        csl::ut::MoveArray<ResourceListener*> resourceListeners;
         void* unk7;
         void* unk8;
+        csl::ut::MoveArray<Listener*> listeners;
+        csl::ut::MoveArray<ResourceListenerSet> resourceListeners;
 
     public:
         void AddResource(hh::fnd::ManagedResource* resource);
@@ -51,6 +54,13 @@ namespace hh::fnd {
         void RemoveResourceListener(ResourceListener* listener, const hh::fnd::ResourceTypeInfo* typeInfo);
 
         const csl::ut::MoveArray<ManagedResource*>& GetResourcesByTypeInfo(const ResourceTypeInfo* typeInfo);
+        inline DynamicResourceContainer* GetResourceContainer(const ResourceTypeInfo* typeInfo) {
+            auto it = resourceContainerIndexByTypeInfo.Find(typeInfo);
+            if (it == resourceContainerIndexByTypeInfo.end())
+                return nullptr;
+                
+            return resourceContainers[resourceContainerIndexByTypeInfo.GetValue(it)];
+        }
         csl::ut::MoveArray<DynamicResourceContainer*>& GetResourceContainers() {
             return resourceContainers;
         }

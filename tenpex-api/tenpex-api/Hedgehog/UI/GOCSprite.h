@@ -3,6 +3,9 @@
 namespace hh::ui {
     class LayerController;
     class UIManager;
+    class GOCSpriteListener {
+
+    };
     class GOCSprite : public game::GOComponent {
     public:
         enum class Flag : uint8_t{
@@ -10,8 +13,10 @@ namespace hh::ui {
             ENABLED,  
         };
 
-        struct Unk1 {
-
+        struct LoadedProject {
+            csl::ut::VariableString name;
+            bool unk1;
+            hh::fnd::Reference<hh::ui::SurfRideProjectContext> projectContext;
         };
 
     private:
@@ -23,30 +28,15 @@ namespace hh::ui {
         };
 
     public:
-        csl::fnd::Delegate<void (GOCSprite*)> OnProjectUnloaded;
-        csl::fnd::Delegate<void (GOCSprite*)> OnProjectLoaded;
-        csl::fnd::Delegate<void (GOCSprite*)> OnLayerControllerCreated;
-        UIManager* uiManager;
         fnd::Reference<SurfRide::Project> project;
-        hh::ui::ResSurfRideProject* projectResource;
         csl::ut::VariableString projectName;
-        bool initialized;
+        bool initialized; 
         fnd::Reference<SurfRideProjectContext> projectContext;
         csl::ut::MoveArray<LayerController*> layerControllers;
-        csl::ut::MoveArray<void*> field_138;
-        csl::ut::MoveArray<void*> field_158;
-        uint64_t renderable;
+        fnd::Reference<Renderable> renderable;
         csl::ut::Bitset<Flag> flags;
-        unsigned short nextId;
-        ViewportDimensions viewportDimensions;
-        uint64_t field_190;
-        uint64_t field_198;
-        uint64_t field_1A0;
-        uint64_t field_1A8;
-        csl::ut::MoveArray<SurfRideCastHandle*> castHandles;
-        csl::ut::PointerMap<SurfRide::Cast*, SurfRideCastHandle> castHandleMap;
-        csl::ut::MoveArray<SurfRideLayerHandle*> layerHandles;
-        csl::ut::PointerMap<SurfRide::Layer*, SurfRideLayerHandle> layerHandleMap;
+        csl::ut::MoveArray<GOCSpriteListener*> listeners;
+        csl::ut::MoveArray<SurfRide::Project*> projects;
 
         LayerController* CreateLayerController(SurfRide::Layer* layer, unsigned short id);
         fnd::Handle<SurfRideCastHandle> GetCastHandle(SurfRide::Cast* cast);
@@ -73,7 +63,9 @@ namespace hh::ui {
         LayerController* CopyLayerController(SurfRide::Layer* layer, unsigned short id);
         LayerController* CreateLayerController(const char* sceneName, const char* layerName, unsigned short id);
         LayerController* CreateLayerControllerWithNextId(SurfRide::Layer* layer);
-        SurfRide::Project* GetProject();
+        inline SurfRide::Project* GetProject() {
+            return project;
+        }
 
         void SetFlag(Flag flag, bool enabled);
         void EnableFlag(Flag flag);

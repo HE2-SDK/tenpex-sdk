@@ -32,17 +32,20 @@ namespace SurfRide
 			IS_3D,
 		};
 
-		csl::ut::MoveArray<void*> unk1;
+		void* unk0;
+		void* unk1;
+		void* unk2;
 		SRS_LAYER* layerData;
 		csl::ut::VariableString name;
 		Scene* scene;
 		ReferenceCast* referenceCast;
 		csl::ut::MoveArray<Cast*> casts;
 		csl::ut::MoveArray<Cast*> topLevelCasts;
-		csl::ut::MoveArray<Cast*> animatingCasts;
 		csl::ut::MoveArray<Transform> transforms;
 		csl::ut::MoveArray<void*> unk8;
 		csl::ut::StringMap<Cast*> castsByName;
+		void* unk3;
+		void* unk4;
 		uint32_t currentAnimationIndex;
 		float currentFrame;
 		float currentFrame2;
@@ -59,9 +62,6 @@ namespace SurfRide
 		bool atAnimationEnd;
 		bool playInReverse;
 		bool unk16;
-		uint32_t unk17;
-		uint32_t unk18;
-		uint32_t unk19;
 		Transform rootTransform;
 		CastInstanceBuffer castInstanceBuffer;
 

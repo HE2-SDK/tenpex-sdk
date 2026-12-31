@@ -732,6 +732,7 @@ namespace tenpexsdk::ucsl {
 #include "SurfRide/Casts/SliceCast.h"
 #include "SurfRide/Layer.h"
 #include "SurfRide/Scene.h"
+#include "SurfRide/DrawInterface.h"
 #include "SurfRide/Project.h"
 #include "SurfRide/Calc.h"
 #include "SurfRide/BinaryData.h"

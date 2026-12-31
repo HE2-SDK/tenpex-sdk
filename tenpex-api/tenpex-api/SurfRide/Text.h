@@ -7,14 +7,13 @@ namespace SurfRide {
         ImageCast* imageCast;
         SRS_IMAGECAST* imageCastData;
         SRS_TEXTDATA* textData;
+        Vector2 textAreaSize;
         uint32_t lineCount;
         uint32_t glyphCount;
-        Vector2 startPosition;
+        Vector2 calculatedTextSize;
         bool counted;
         const char* buffer; // UTF-8 encoded
         uint32_t bufferSize;
-        Vector2 calculatedTextSize;
-        Vector2 textAreaSize;
         csl::ut::MoveArray<SRS_CELL3D> cells;
 
         Text(ImageCast* imageCast);

@@ -2033,12 +2033,6 @@ PUBLIC ?GetDvSceneControl@DiEventManager@dv@hh@@UEAAPEAVDvSceneControl@23@XZ
     add rax, moduleOffset
     jmp rax
 
-PUBLIC ?CalcTrackTypeCropIndex1@Cast@SurfRide@@UEAAXMPEBUSRS_TRACK@2@@Z
-?CalcTrackTypeCropIndex1@Cast@SurfRide@@UEAAXMPEBUSRS_TRACK@2@@Z:
-    mov rax, 038930h
-    add rax, moduleOffset
-    jmp rax
-
 PUBLIC ?SetCellProbably@Cast@SurfRide@@UEAAXPEAX@Z
 ?SetCellProbably@Cast@SurfRide@@UEAAXPEAX@Z:
     mov rax, 038930h
@@ -2053,6 +2047,12 @@ PUBLIC ?CreateTextListener@UITextInterface@ui@hh@@UEAAPEAVTextListenerObject@23@
 
 PUBLIC ?GetMainRenderingPipeline@RenderingEngineRangers@gfx@hh@@UEBAPEAVRenderingPipeline@needle@3@XZ
 ?GetMainRenderingPipeline@RenderingEngineRangers@gfx@hh@@UEBAPEAVRenderingPipeline@needle@3@XZ:
+    mov rax, 038930h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?GetCellCount@Cast@SurfRide@@UEBAIXZ
+?GetCellCount@Cast@SurfRide@@UEBAIXZ:
     mov rax, 038930h
     add rax, moduleOffset
     jmp rax
@@ -2375,6 +2375,12 @@ PUBLIC ?UnkFunc17@RenderJob@needle@hh@@UEAAIXZ
     add rax, moduleOffset
     jmp rax
 
+PUBLIC ?GetCellCount@ImageCast@SurfRide@@UEBAIXZ
+?GetCellCount@ImageCast@SurfRide@@UEBAIXZ:
+    mov rax, 04e2e0h
+    add rax, moduleOffset
+    jmp rax
+
 PUBLIC ?GetSceneParameter@ManagerImpl@Cyan@@UEBAAEAUSceneParameter@Manager@2@XZ
 ?GetSceneParameter@ManagerImpl@Cyan@@UEBAAEAUSceneParameter@Manager@2@XZ:
     mov rax, 04e460h
@@ -2432,6 +2438,12 @@ PUBLIC ?LoadUserName@UserServiceSteam@fnd@hh@@UEBA?AVString@ut@csl@@AEBUUserInfo
 PUBLIC ?LoadUserName@UserServiceSteam@fnd@hh@@UEBA?AVString@ut@csl@@AEBUUserId@23@@Z
 ?LoadUserName@UserServiceSteam@fnd@hh@@UEBA?AVString@ut@csl@@AEBUUserId@23@@Z:
     mov rax, 055b40h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?GetCellProbably@ImageCast@SurfRide@@UEBAPEAXXZ
+?GetCellProbably@ImageCast@SurfRide@@UEBAPEAXXZ:
+    mov rax, 058880h
     add rax, moduleOffset
     jmp rax
 
@@ -2561,9 +2573,15 @@ PUBLIC ?UnkFunc14@DisplaySwapDeviceDX11@ImplDX11@needle@hh@@UEAA_KXZ
     add rax, moduleOffset
     jmp rax
 
+PUBLIC ?CalcTrackTypeCropIndex1@Cast@SurfRide@@UEAAXMPEBUSRS_TRACK@2@@Z
+?CalcTrackTypeCropIndex1@Cast@SurfRide@@UEAAXMPEBUSRS_TRACK@2@@Z:
+    mov rax, 097d40h
+    add rax, moduleOffset
+    jmp rax
+
 PUBLIC ?GetCellProbably@SliceCast@SurfRide@@UEBAPEAXXZ
 ?GetCellProbably@SliceCast@SurfRide@@UEBAPEAXXZ:
-    mov rax, 097ce0h
+    mov rax, 097d40h
     add rax, moduleOffset
     jmp rax
 
@@ -3959,6 +3977,24 @@ PUBLIC ?Free@ReferencedObject@SurfRide@@QEAAXXZ
     add rax, moduleOffset
     jmp rax
 
+PUBLIC ??0Layer@SurfRide@@QEAA@AEBUSRS_LAYER@1@PEAVScene@1@@Z
+??0Layer@SurfRide@@QEAA@AEBUSRS_LAYER@1@PEAVScene@1@@Z:
+    mov rax, 038bfa0h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ??_DLayer@SurfRide@@QEAAXXZ
+??_DLayer@SurfRide@@QEAAXXZ:
+    mov rax, 038c450h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?ApplyAnimation@Layer@SurfRide@@QEAA_NH@Z
+?ApplyAnimation@Layer@SurfRide@@QEAA_NH@Z:
+    mov rax, 038c4b0h
+    add rax, moduleOffset
+    jmp rax
+
 PUBLIC ?StartAnimation@Layer@SurfRide@@QEAA_NH@Z
 ?StartAnimation@Layer@SurfRide@@QEAA_NH@Z:
     mov rax, 038c510h
@@ -4067,14 +4103,86 @@ PUBLIC ?SetUpAnimationLinks@Layer@SurfRide@@AEAAXPEAUSRS_ANIMATION@2@@Z
     add rax, moduleOffset
     jmp rax
 
+PUBLIC ?UpdateFrame@Layer@SurfRide@@AEAAXM@Z
+?UpdateFrame@Layer@SurfRide@@AEAAXM@Z:
+    mov rax, 038d150h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ??0Project@SurfRide@@QEAA@XZ
+??0Project@SurfRide@@QEAA@XZ:
+    mov rax, 038d580h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ??_DProject@SurfRide@@QEAAXXZ
+??_DProject@SurfRide@@QEAAXXZ:
+    mov rax, 038d5e0h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?ApplyMemoryImageToProject@Project@SurfRide@@QEAAXPEAXPEAVBinaryData@2@_N@Z
+?ApplyMemoryImageToProject@Project@SurfRide@@QEAAXPEAXPEAVBinaryData@2@_N@Z:
+    mov rax, 038d730h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?ApplyMemoryImageToTextureList@Project@SurfRide@@QEAAXPEAXPEAVBinaryData@2@@Z
+?ApplyMemoryImageToTextureList@Project@SurfRide@@QEAAXPEAXPEAVBinaryData@2@@Z:
+    mov rax, 038d910h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?GetCameraData@Project@SurfRide@@QEAAPEAUSRS_CAMERA@2@XZ
+?GetCameraData@Project@SurfRide@@QEAAPEAUSRS_CAMERA@2@XZ:
+    mov rax, 038da60h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?GetScene@Project@SurfRide@@QEAAPEAVScene@2@PEBD@Z
+?GetScene@Project@SurfRide@@QEAAPEAVScene@2@PEBD@Z:
+    mov rax, 038da90h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ??0Scene@SurfRide@@QEAA@AEBUSRS_SCENE@1@PEAVProject@1@@Z
+??0Scene@SurfRide@@QEAA@AEBUSRS_SCENE@1@PEAVProject@1@@Z:
+    mov rax, 038dc20h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ??_DScene@SurfRide@@QEAAXXZ
+??_DScene@SurfRide@@QEAAXXZ:
+    mov rax, 038de40h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?GetLayer@Scene@SurfRide@@QEAAPEAVLayer@2@I@Z
+?GetLayer@Scene@SurfRide@@QEAAPEAVLayer@2@I@Z:
+    mov rax, 038e190h
+    add rax, moduleOffset
+    jmp rax
+
 PUBLIC ?GetLayer@Scene@SurfRide@@QEAAPEAVLayer@2@PEBD@Z
 ?GetLayer@Scene@SurfRide@@QEAAPEAVLayer@2@PEBD@Z:
     mov rax, 038e200h
     add rax, moduleOffset
     jmp rax
 
+PUBLIC ?SetHideFlag@Scene@SurfRide@@QEAAX_N@Z
+?SetHideFlag@Scene@SurfRide@@QEAAX_N@Z:
+    mov rax, 038e420h
+    add rax, moduleOffset
+    jmp rax
+
 PUBLIC ??0Cast@SurfRide@@QEAA@AEBUSRS_CASTNODE@1@PEAV01@PEAVLayer@1@@Z
 ??0Cast@SurfRide@@QEAA@AEBUSRS_CASTNODE@1@PEAV01@PEAVLayer@1@@Z:
+    mov rax, 038e680h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ??0Cast@SurfRide@@QEAA@PEAUSRS_CASTNODE@1@PEAV01@PEAVLayer@1@@Z
+??0Cast@SurfRide@@QEAA@PEAUSRS_CASTNODE@1@PEAV01@PEAVLayer@1@@Z:
     mov rax, 038e680h
     add rax, moduleOffset
     jmp rax
@@ -4139,15 +4247,21 @@ PUBLIC ?SetFlag1000@Cast@SurfRide@@QEAAX_N@Z
     add rax, moduleOffset
     jmp rax
 
-PUBLIC ?UpdateThis@Cast@SurfRide@@UEAAXMPEBV12@@Z
-?UpdateThis@Cast@SurfRide@@UEAAXMPEBV12@@Z:
+PUBLIC ?SetFlags@Cast@SurfRide@@QEAAXI@Z
+?SetFlags@Cast@SurfRide@@QEAAXI@Z:
+    mov rax, 0390230h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?UnkFunc12@Cast@SurfRide@@UEAA_KXZ
+?UnkFunc12@Cast@SurfRide@@UEAA_KXZ:
     mov rax, 0390360h
     add rax, moduleOffset
     jmp rax
 
-PUBLIC ?UpdateThis@ReferenceCast@SurfRide@@UEAAXMPEBVCast@2@@Z
-?UpdateThis@ReferenceCast@SurfRide@@UEAAXMPEBVCast@2@@Z:
-    mov rax, 0390360h
+PUBLIC ?UpdateThis@Cast@SurfRide@@UEAAXMPEBV12@@Z
+?UpdateThis@Cast@SurfRide@@UEAAXMPEBV12@@Z:
+    mov rax, 0390680h
     add rax, moduleOffset
     jmp rax
 
@@ -4205,6 +4319,12 @@ PUBLIC ?Initialize2D@Transform@SurfRide@@QEAAXPEAUSRS_TRS2D@2@PEAVCast@2@@Z
     add rax, moduleOffset
     jmp rax
 
+PUBLIC ?Initialize3D@Transform@SurfRide@@QEAAXPEAUSRS_TRS3D@2@PEAVCast@2@@Z
+?Initialize3D@Transform@SurfRide@@QEAAXPEAUSRS_TRS3D@2@PEAVCast@2@@Z:
+    mov rax, 0391050h
+    add rax, moduleOffset
+    jmp rax
+
 PUBLIC ?SetMaterialColor@Transform@SurfRide@@QEAAXAEBUColor@v6@swif@resources@ucsl@@@Z
 ?SetMaterialColor@Transform@SurfRide@@QEAAXAEBUColor@v6@swif@resources@ucsl@@@Z:
     mov rax, 03911d0h
@@ -4217,15 +4337,63 @@ PUBLIC ??0ImageCast@SurfRide@@QEAA@PEAUSRS_CASTNODE@1@PEAVCast@1@PEAVLayer@1@@Z
     add rax, moduleOffset
     jmp rax
 
+PUBLIC ??_DImageCast@SurfRide@@QEAAXXZ
+??_DImageCast@SurfRide@@QEAAXXZ:
+    mov rax, 0391af0h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?CalcTrackTypeCropIndex0@ImageCast@SurfRide@@UEAAXMPEBUSRS_TRACK@2@@Z
+?CalcTrackTypeCropIndex0@ImageCast@SurfRide@@UEAAXMPEBUSRS_TRACK@2@@Z:
+    mov rax, 0391b90h
+    add rax, moduleOffset
+    jmp rax
+
 PUBLIC ?CalcTrackTypeCropIndex1@ImageCast@SurfRide@@UEAAXMPEBUSRS_TRACK@2@@Z
 ?CalcTrackTypeCropIndex1@ImageCast@SurfRide@@UEAAXMPEBUSRS_TRACK@2@@Z:
     mov rax, 0391c20h
     add rax, moduleOffset
     jmp rax
 
+PUBLIC ?CalcTrackTypeHeight@ImageCast@SurfRide@@UEAAXMPEBUSRS_TRACK@2@@Z
+?CalcTrackTypeHeight@ImageCast@SurfRide@@UEAAXMPEBUSRS_TRACK@2@@Z:
+    mov rax, 0391cb0h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?UnkFunc3@ImageCast@SurfRide@@UEAAXXZ
+?UnkFunc3@ImageCast@SurfRide@@UEAAXXZ:
+    mov rax, 0391ce0h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?CalcTrackTypeWidth@ImageCast@SurfRide@@UEAAXMPEBUSRS_TRACK@2@@Z
+?CalcTrackTypeWidth@ImageCast@SurfRide@@UEAAXMPEBUSRS_TRACK@2@@Z:
+    mov rax, 0391ce0h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?UnkFunc2@ImageCast@SurfRide@@UEAA_NXZ
+?UnkFunc2@ImageCast@SurfRide@@UEAA_NXZ:
+    mov rax, 0391e60h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?Render@ImageCast@SurfRide@@UEAAXPEAVDrawInterface@2@PEAX@Z
+?Render@ImageCast@SurfRide@@UEAAXPEAVDrawInterface@2@PEAX@Z:
+    mov rax, 0391e60h
+    add rax, moduleOffset
+    jmp rax
+
 PUBLIC ?GetSize@ImageCast@SurfRide@@QEBA?AVVector2@math@csl@@XZ
 ?GetSize@ImageCast@SurfRide@@QEBA?AVVector2@math@csl@@XZ:
     mov rax, 0391fc0h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?GetRuntimeTypeInfo@ImageCast@SurfRide@@UEBAPEAXXZ
+?GetRuntimeTypeInfo@ImageCast@SurfRide@@UEBAPEAXXZ:
+    mov rax, 0391ff0h
     add rax, moduleOffset
     jmp rax
 
@@ -4241,6 +4409,24 @@ PUBLIC ?GetPreviousState@GOCAnimator@anim@hh@@QEBAPEAVImpl@AnimationState@23@H@Z
     add rax, moduleOffset
     jmp rax
 
+PUBLIC ?InitializeText@ImageCast@SurfRide@@QEAAXXZ
+?InitializeText@ImageCast@SurfRide@@QEAAXXZ:
+    mov rax, 0392100h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?SetCellProbably@ImageCast@SurfRide@@UEAAXPEAX@Z
+?SetCellProbably@ImageCast@SurfRide@@UEAAXPEAX@Z:
+    mov rax, 0392170h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?UnkFunc12@ImageCast@SurfRide@@UEAA_KXZ
+?UnkFunc12@ImageCast@SurfRide@@UEAA_KXZ:
+    mov rax, 0392260h
+    add rax, moduleOffset
+    jmp rax
+
 PUBLIC ?UpdateThis@ImageCast@SurfRide@@UEAAXMPEBVCast@2@@Z
 ?UpdateThis@ImageCast@SurfRide@@UEAAXMPEBVCast@2@@Z:
     mov rax, 0392740h
@@ -4253,9 +4439,51 @@ PUBLIC ??0SliceCast@SurfRide@@QEAA@PEAUSRS_CASTNODE@1@PEAVCast@1@PEAVLayer@1@@Z
     add rax, moduleOffset
     jmp rax
 
+PUBLIC ??_DSliceCast@SurfRide@@QEAAXXZ
+??_DSliceCast@SurfRide@@QEAAXXZ:
+    mov rax, 03929d0h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?CalcTrackTypeHeight@SliceCast@SurfRide@@UEAAXMPEBUSRS_TRACK@2@@Z
+?CalcTrackTypeHeight@SliceCast@SurfRide@@UEAAXMPEBUSRS_TRACK@2@@Z:
+    mov rax, 0392aa0h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?UnkFunc3@SliceCast@SurfRide@@UEAAXXZ
+?UnkFunc3@SliceCast@SurfRide@@UEAAXXZ:
+    mov rax, 0392ae0h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?CalcTrackTypeWidth@SliceCast@SurfRide@@UEAAXMPEBUSRS_TRACK@2@@Z
+?CalcTrackTypeWidth@SliceCast@SurfRide@@UEAAXMPEBUSRS_TRACK@2@@Z:
+    mov rax, 0392ae0h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?UnkFunc2@SliceCast@SurfRide@@UEAA_NXZ
+?UnkFunc2@SliceCast@SurfRide@@UEAA_NXZ:
+    mov rax, 0392cb0h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?Render@SliceCast@SurfRide@@UEAAXPEAVDrawInterface@2@PEAX@Z
+?Render@SliceCast@SurfRide@@UEAAXPEAVDrawInterface@2@PEAX@Z:
+    mov rax, 0392cb0h
+    add rax, moduleOffset
+    jmp rax
+
 PUBLIC ?GetCellCount@SliceCast@SurfRide@@UEBAIXZ
 ?GetCellCount@SliceCast@SurfRide@@UEBAIXZ:
     mov rax, 0392e00h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?GetRuntimeTypeInfo@SliceCast@SurfRide@@UEBAPEAXXZ
+?GetRuntimeTypeInfo@SliceCast@SurfRide@@UEBAPEAXXZ:
+    mov rax, 0392e20h
     add rax, moduleOffset
     jmp rax
 
@@ -4268,6 +4496,12 @@ PUBLIC ?SetCellProbably@SliceCast@SurfRide@@UEAAXPEAX@Z
 PUBLIC ?UnkFunc12@SliceCast@SurfRide@@UEAA_KXZ
 ?UnkFunc12@SliceCast@SurfRide@@UEAA_KXZ:
     mov rax, 0393850h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?ApplyMemoryImageToProject@SurfRide@@YAPEAVProject@1@PEAX_N@Z
+?ApplyMemoryImageToProject@SurfRide@@YAPEAVProject@1@PEAX_N@Z:
+    mov rax, 03938d0h
     add rax, moduleOffset
     jmp rax
 
@@ -4289,6 +4523,18 @@ PUBLIC ?GetScreenResolution@SurfRide@@YA?AUSrScreenResolution@1@XZ
     add rax, moduleOffset
     jmp rax
 
+PUBLIC ??0TextureList@SurfRide@@QEAA@PEAUSRS_TEXTURELIST@1@@Z
+??0TextureList@SurfRide@@QEAA@PEAUSRS_TEXTURELIST@1@@Z:
+    mov rax, 03939c0h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?SetTextureData@TextureList@SurfRide@@QEAAXPEAVTextureData@2@@Z
+?SetTextureData@TextureList@SurfRide@@QEAAXPEAVTextureData@2@@Z:
+    mov rax, 0393a90h
+    add rax, moduleOffset
+    jmp rax
+
 PUBLIC ??0ReferenceCast@SurfRide@@QEAA@AEBUSRS_CASTNODE@1@PEAXPEAVLayer@1@@Z
 ??0ReferenceCast@SurfRide@@QEAA@AEBUSRS_CASTNODE@1@PEAXPEAVLayer@1@@Z:
     mov rax, 0393ab0h
@@ -4307,14 +4553,20 @@ PUBLIC ?UnkFunc2@Cast@SurfRide@@UEAA_NXZ
     add rax, moduleOffset
     jmp rax
 
+PUBLIC ?Render@ReferenceCast@SurfRide@@UEAAXPEAVDrawInterface@2@PEAX@Z
+?Render@ReferenceCast@SurfRide@@UEAAXPEAVDrawInterface@2@PEAX@Z:
+    mov rax, 0393d20h
+    add rax, moduleOffset
+    jmp rax
+
 PUBLIC ?GetRuntimeTypeInfo@ReferenceCast@SurfRide@@UEBAPEAXXZ
 ?GetRuntimeTypeInfo@ReferenceCast@SurfRide@@UEBAPEAXXZ:
     mov rax, 0393d50h
     add rax, moduleOffset
     jmp rax
 
-PUBLIC ?GetCellCount@Cast@SurfRide@@UEBAIXZ
-?GetCellCount@Cast@SurfRide@@UEBAIXZ:
+PUBLIC ?UpdateThis@ReferenceCast@SurfRide@@UEAAXMPEBVCast@2@@Z
+?UpdateThis@ReferenceCast@SurfRide@@UEAAXMPEBVCast@2@@Z:
     mov rax, 0393d60h
     add rax, moduleOffset
     jmp rax
@@ -4322,6 +4574,12 @@ PUBLIC ?GetCellCount@Cast@SurfRide@@UEBAIXZ
 PUBLIC ?Vector3Scale@math@csl@@YA?AVVector3@12@AEBV312@M@Z
 ?Vector3Scale@math@csl@@YA?AVVector3@12@AEBV312@M@Z:
     mov rax, 0393fb6h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ??0CastInstanceBuffer@SurfRide@@QEAA@_K@Z
+??0CastInstanceBuffer@SurfRide@@QEAA@_K@Z:
+    mov rax, 0394170h
     add rax, moduleOffset
     jmp rax
 
@@ -4343,9 +4601,27 @@ PUBLIC ?SetVertexColor@SRS_CELL3D@SurfRide@@QEAAXIAEBUColor@2@@Z
     add rax, moduleOffset
     jmp rax
 
+PUBLIC ?ApplyMemoryImageToProject@BinaryData@SurfRide@@QEAAPEAVProject@2@_N@Z
+?ApplyMemoryImageToProject@BinaryData@SurfRide@@QEAAPEAVProject@2@_N@Z:
+    mov rax, 0394390h
+    add rax, moduleOffset
+    jmp rax
+
 PUBLIC ?GetBinaryFileHeader@BinaryData@SurfRide@@QEAAPEAUSRS_BINARY_FILE_HEADER_CHUNK@2@XZ
 ?GetBinaryFileHeader@BinaryData@SurfRide@@QEAAPEAUSRS_BINARY_FILE_HEADER_CHUNK@2@XZ:
     mov rax, 03944d0h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?ResetAddress@BinaryData@SurfRide@@QEAAXPEAX0I@Z
+?ResetAddress@BinaryData@SurfRide@@QEAAXPEAX0I@Z:
+    mov rax, 03944f0h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ??0ExtensionCollection@Cast@SurfRide@@QEAA@PEAVIAllocator@fnd@csl@@@Z
+??0ExtensionCollection@Cast@SurfRide@@QEAA@PEAVIAllocator@fnd@csl@@@Z:
+    mov rax, 0394700h
     add rax, moduleOffset
     jmp rax
 
@@ -4445,6 +4721,12 @@ PUBLIC ?IsIntervalZero@Blur@SurfRide@@QEBA_NXZ
     add rax, moduleOffset
     jmp rax
 
+PUBLIC ??0Blur3D@SurfRide@@QEAA@PEAUSRS_BLUR3D@1@PEAVCast@1@@Z
+??0Blur3D@SurfRide@@QEAA@PEAUSRS_BLUR3D@1@PEAVCast@1@@Z:
+    mov rax, 0396d90h
+    add rax, moduleOffset
+    jmp rax
+
 PUBLIC ??_DBlur3D@SurfRide@@QEAAXXZ
 ??_DBlur3D@SurfRide@@QEAAXXZ:
     mov rax, 0396f10h
@@ -4493,6 +4775,12 @@ PUBLIC ??0Reflect@SurfRide@@QEAA@PEAUSRS_REFLECT@1@PEAVCast@1@@Z
     add rax, moduleOffset
     jmp rax
 
+PUBLIC ??_DReflect@SurfRide@@QEAAXXZ
+??_DReflect@SurfRide@@QEAAXXZ:
+    mov rax, 0397a60h
+    add rax, moduleOffset
+    jmp rax
+
 PUBLIC ??0Reflect3D@SurfRide@@QEAA@PEAUSRS_REFLECT3D@1@PEAVCast@1@@Z
 ??0Reflect3D@SurfRide@@QEAA@PEAUSRS_REFLECT3D@1@PEAVCast@1@@Z:
     mov rax, 0397b20h
@@ -4529,6 +4817,18 @@ PUBLIC ??DColor@SurfRide@@QEAA?AU01@AEBU01@@Z
     add rax, moduleOffset
     jmp rax
 
+PUBLIC ??0Text@SurfRide@@QEAA@PEAVImageCast@1@@Z
+??0Text@SurfRide@@QEAA@PEAVImageCast@1@@Z:
+    mov rax, 03984c0h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?Count@Text@SurfRide@@QEAAXXZ
+?Count@Text@SurfRide@@QEAAXXZ:
+    mov rax, 0398660h
+    add rax, moduleOffset
+    jmp rax
+
 PUBLIC ?UnkFunc2@BgmIdExtension@snd@app@@UEAAXXZ
 ?UnkFunc2@BgmIdExtension@snd@app@@UEAAXXZ:
     mov rax, 0398a60h
@@ -4562,6 +4862,12 @@ PUBLIC ?SR_MakeCellUv2@SurfRide@@YAXPEBUSRS_CROPREF@1@IIAEBUSrTexCoord@1@1IW4ECr
 PUBLIC ?SR_MakeCellUv@SurfRide@@YAXPEBUSRS_CROPREF@1@IIIPEBUSRS_TEXTURELIST@1@W4ECropSurface@1@PEAUSRS_CELL3D@1@@Z
 ?SR_MakeCellUv@SurfRide@@YAXPEBUSRS_CROPREF@1@IIIPEBUSRS_TEXTURELIST@1@W4ECropSurface@1@PEAUSRS_CELL3D@1@@Z:
     mov rax, 03999c0h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ??0Slice@SurfRide@@QEAA@PEAUSRS_SLICE@1@@Z
+??0Slice@SurfRide@@QEAA@PEAUSRS_SLICE@1@@Z:
+    mov rax, 0399a80h
     add rax, moduleOffset
     jmp rax
 
@@ -4703,6 +5009,12 @@ PUBLIC ?RemoveListener@TimeService@game@app@@QEAAXPEAVTimeServiceListener@23@@Z
     add rax, moduleOffset
     jmp rax
 
+PUBLIC ?SetupSurfRideProject@UIManager@ui@hh@@QEAAPEAVProject@SurfRide@@PEAVResSurfRideProject@23@PEAVIAllocator@fnd@csl@@@Z
+?SetupSurfRideProject@UIManager@ui@hh@@QEAAPEAVProject@SurfRide@@PEAVResSurfRideProject@23@PEAVIAllocator@fnd@csl@@@Z:
+    mov rax, 03f32e0h
+    add rax, moduleOffset
+    jmp rax
+
 PUBLIC ?Create@UIManager@services@heur@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z
 ?Create@UIManager@services@heur@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z:
     mov rax, 03f3400h
@@ -4711,6 +5023,12 @@ PUBLIC ?Create@UIManager@services@heur@@CAPEAV123@PEAVIAllocator@fnd@csl@@@Z
 
 PUBLIC ?GetClass@UIManager@services@heur@@SAPEBVGameServiceClass@game@hh@@XZ
 ?GetClass@UIManager@services@heur@@SAPEBVGameServiceClass@game@hh@@XZ:
+    mov rax, 03f3450h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?GetClass@UIManager@ui@hh@@SAPEBVGameServiceClass@game@3@XZ
+?GetClass@UIManager@ui@hh@@SAPEBVGameServiceClass@game@3@XZ:
     mov rax, 03f3450h
     add rax, moduleOffset
     jmp rax
@@ -4865,6 +5183,12 @@ PUBLIC ?SetAnimation@LayerController@ui@hh@@CA_NPEAVLayer@SurfRide@@HM_N@Z
     add rax, moduleOffset
     jmp rax
 
+PUBLIC ??_DGOCSprite@ui@hh@@QEAAXXZ
+??_DGOCSprite@ui@hh@@QEAAXXZ:
+    mov rax, 03fdd80h
+    add rax, moduleOffset
+    jmp rax
+
 PUBLIC ??_DRenderable@GOCSprite@ui@hh@@QEAAXXZ
 ??_DRenderable@GOCSprite@ui@hh@@QEAAXXZ:
     mov rax, 03fded0h
@@ -4883,6 +5207,18 @@ PUBLIC ?CreateLayerControllerWithNextId@GOCSprite@ui@hh@@QEAAPEAVLayerController
     add rax, moduleOffset
     jmp rax
 
+PUBLIC ?CreateLayerController@GOCSprite@ui@hh@@QEAAPEAVLayerController@23@PEAVLayer@SurfRide@@G@Z
+?CreateLayerController@GOCSprite@ui@hh@@QEAAPEAVLayerController@23@PEAVLayer@SurfRide@@G@Z:
+    mov rax, 03fe270h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?CreateLayerController@GOCSprite@ui@hh@@QEAAPEAVLayerController@23@PEBD0G@Z
+?CreateLayerController@GOCSprite@ui@hh@@QEAAPEAVLayerController@23@PEBD0G@Z:
+    mov rax, 03fe3e0h
+    add rax, moduleOffset
+    jmp rax
+
 PUBLIC ?DisableFlag@GOCSprite@ui@hh@@QEAAXW4Flag@123@@Z
 ?DisableFlag@GOCSprite@ui@hh@@QEAAXW4Flag@123@@Z:
     mov rax, 03fe5a0h
@@ -4892,6 +5228,24 @@ PUBLIC ?DisableFlag@GOCSprite@ui@hh@@QEAAXW4Flag@123@@Z
 PUBLIC ?EnableFlag@GOCSprite@ui@hh@@QEAAXW4Flag@123@@Z
 ?EnableFlag@GOCSprite@ui@hh@@QEAAXW4Flag@123@@Z:
     mov rax, 03fe5c0h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?Create@GOCSprite@ui@hh@@CAPEAVGOComponent@game@3@PEAVIAllocator@fnd@csl@@@Z
+?Create@GOCSprite@ui@hh@@CAPEAVGOComponent@game@3@PEAVIAllocator@fnd@csl@@@Z:
+    mov rax, 03fe5e0h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?GetRuntimeTypeInfo@GOCSprite@ui@hh@@UEBAPEAXXZ
+?GetRuntimeTypeInfo@GOCSprite@ui@hh@@UEBAPEAXXZ:
+    mov rax, 03fe760h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?OnGOCEvent@GOCSprite@ui@hh@@UEAAXW4GOCEvent@GOComponent@game@3@AEAVGameObject@63@PEAX@Z
+?OnGOCEvent@GOCSprite@ui@hh@@UEAAXW4GOCEvent@GOComponent@game@3@AEAVGameObject@63@PEAX@Z:
+    mov rax, 03fe8b0h
     add rax, moduleOffset
     jmp rax
 
@@ -4916,6 +5270,18 @@ PUBLIC ?Setup@GOCSprite@ui@hh@@QEAAXAEBUSetupInfo@123@@Z
 PUBLIC ?GetClass@GOCSprite@ui@hh@@SAPEBVGOComponentClass@game@3@XZ
 ?GetClass@GOCSprite@ui@hh@@SAPEBVGOComponentClass@game@3@XZ:
     mov rax, 03ff1a0h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?Update@GOCSprite@ui@hh@@UEAAXW4UpdatingPhase@fnd@3@AEBUSUpdateInfo@53@@Z
+?Update@GOCSprite@ui@hh@@UEAAXW4UpdatingPhase@fnd@3@AEBUSUpdateInfo@53@@Z:
+    mov rax, 03ff1b0h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?UpdateAsync@GOCSprite@ui@hh@@UEAAXW4UpdatingPhase@fnd@3@AEBUSUpdateInfo@53@PEAX@Z
+?UpdateAsync@GOCSprite@ui@hh@@UEAAXW4UpdatingPhase@fnd@3@AEBUSUpdateInfo@53@PEAX@Z:
+    mov rax, 03ff2d0h
     add rax, moduleOffset
     jmp rax
 
@@ -4976,6 +5342,12 @@ PUBLIC ?RemoveCallback@ObjNpcSonic@app@@UEAAXPEAVGameManager@game@hh@@@Z
 PUBLIC ?SetTexture@SurfRideTextureDataMIRAGE@surfride@ui@hh@@QEAAXIPEAVTexture@needle@4@@Z
 ?SetTexture@SurfRideTextureDataMIRAGE@surfride@ui@hh@@QEAAXIPEAVTexture@needle@4@@Z:
     mov rax, 0403650h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?CreateInstance@SurfRideTextureDataMIRAGE@surfride@ui@hh@@QEAAPEAV1234@PEAVIAllocator@fnd@csl@@@Z
+?CreateInstance@SurfRideTextureDataMIRAGE@surfride@ui@hh@@QEAAPEAV1234@PEAVIAllocator@fnd@csl@@@Z:
+    mov rax, 0403690h
     add rax, moduleOffset
     jmp rax
 
@@ -5342,6 +5714,18 @@ PUBLIC ?Update@DvElementVertexAnimationTexture@dv@hh@@UEAAXHAEAVTransform@math@c
 PUBLIC ?OnGOCEvent@GOCUIEffect@ui@hh@@UEAAXW4GOCEvent@GOComponent@game@3@AEAVGameObject@63@PEAX@Z
 ?OnGOCEvent@GOCUIEffect@ui@hh@@UEAAXW4GOCEvent@GOComponent@game@3@AEAVGameObject@63@PEAX@Z:
     mov rax, 0416b60h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ??0SurfRideProjectContext@ui@hh@@QEAA@PEAVIAllocator@fnd@csl@@@Z
+??0SurfRideProjectContext@ui@hh@@QEAA@PEAVIAllocator@fnd@csl@@@Z:
+    mov rax, 04187a0h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ??_DSurfRideProjectContext@ui@hh@@QEAAXXZ
+??_DSurfRideProjectContext@ui@hh@@QEAAXXZ:
+    mov rax, 04187f0h
     add rax, moduleOffset
     jmp rax
 
@@ -7313,6 +7697,24 @@ PUBLIC ?SetMaterial@PrimitiveRenderer@needle@hh@@QEAAXH@Z
     add rax, moduleOffset
     jmp rax
 
+PUBLIC ??0RenderingEngineNeedle@gfx@hh@@QEAA@PEAVIAllocator@fnd@csl@@@Z
+??0RenderingEngineNeedle@gfx@hh@@QEAA@PEAVIAllocator@fnd@csl@@@Z:
+    mov rax, 044c830h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ??_DImpl@RenderingEngineNeedle@gfx@hh@@QEAAXXZ
+??_DImpl@RenderingEngineNeedle@gfx@hh@@QEAAXXZ:
+    mov rax, 044c970h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ??_DRenderingEngineNeedle@gfx@hh@@QEAAXXZ
+??_DRenderingEngineNeedle@gfx@hh@@QEAAXXZ:
+    mov rax, 044cb20h
+    add rax, moduleOffset
+    jmp rax
+
 PUBLIC ?AddRenderable@NeedleRenderer@gfx@hh@@QEAAXPEAVRenderable@gfnd@3@@Z
 ?AddRenderable@NeedleRenderer@gfx@hh@@QEAAXPEAVRenderable@gfnd@3@@Z:
     mov rax, 044cc10h
@@ -7400,6 +7802,12 @@ PUBLIC ?GetSupportFX@RenderingEngineNeedle@gfx@hh@@UEAAPEAVSupportFX@needle@3@XZ
 PUBLIC ?GetWorld@RenderingEngineNeedle@gfx@hh@@UEBAPEAXXZ
 ?GetWorld@RenderingEngineNeedle@gfx@hh@@UEBAPEAXXZ:
     mov rax, 044cef0h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?Startup@RenderingEngineNeedle@gfx@hh@@UEAA_KXZ
+?Startup@RenderingEngineNeedle@gfx@hh@@UEAA_KXZ:
+    mov rax, 044d0d0h
     add rax, moduleOffset
     jmp rax
 
@@ -8063,6 +8471,12 @@ PUBLIC ?RemoveGameStepListener@GameManager@game@hh@@QEAAXPEAVGameStepListener@23
     add rax, moduleOffset
     jmp rax
 
+PUBLIC ?RemoveListener@GameManager@game@hh@@QEAAXPEAVGameManagerListener@23@@Z
+?RemoveListener@GameManager@game@hh@@QEAAXPEAVGameManagerListener@23@@Z:
+    mov rax, 045e3e0h
+    add rax, moduleOffset
+    jmp rax
+
 PUBLIC ?RemoveEditorStepListener@GameManager@game@hh@@QEAAXPEAVEditorStepListener@23@@Z
 ?RemoveEditorStepListener@GameManager@game@hh@@QEAAXPEAVEditorStepListener@23@@Z:
     mov rax, 045e440h
@@ -8540,12 +8954,6 @@ PUBLIC ?GetClass@InputManager@game@hh@@SAPEBVGameServiceClass@23@XZ
 PUBLIC ?SetSkeletonBlender@AnimationStateMachine@anim@hh@@QEAAXPEAVSkeletonBlender@23@@Z
 ?SetSkeletonBlender@AnimationStateMachine@anim@hh@@QEAAXPEAVSkeletonBlender@23@@Z:
     mov rax, 046a5d0h
-    add rax, moduleOffset
-    jmp rax
-
-PUBLIC ?RemoveListener@GameManager@game@hh@@QEAAXPEAVGameManagerListener@23@@Z
-?RemoveListener@GameManager@game@hh@@QEAAXPEAVGameManagerListener@23@@Z:
-    mov rax, 046a8e0h
     add rax, moduleOffset
     jmp rax
 
@@ -9452,12 +9860,6 @@ PUBLIC ??_DGOCPlayerReplayPlayer@player@app@@QEAAXXZ
 PUBLIC ?Stop@EffectHandle@eff@hh@@QEAAXXZ
 ?Stop@EffectHandle@eff@hh@@QEAAXXZ:
     mov rax, 0486cd0h
-    add rax, moduleOffset
-    jmp rax
-
-PUBLIC ??0Slice@SurfRide@@QEAA@PEAUSRS_SLICE@1@@Z
-??0Slice@SurfRide@@QEAA@PEAUSRS_SLICE@1@@Z:
-    mov rax, 0486d00h
     add rax, moduleOffset
     jmp rax
 
@@ -10565,6 +10967,12 @@ PUBLIC ?Free@ThreadSafeTlsfHeapAllocator@fnd@hh@@UEAAXPEAX@Z
     add rax, moduleOffset
     jmp rax
 
+PUBLIC ?AddResourceListener@ResourceManager@fnd@hh@@QEAAXPEAVResourceListener@123@PEBUResourceTypeInfo@23@@Z
+?AddResourceListener@ResourceManager@fnd@hh@@QEAAXPEAVResourceListener@123@PEBUResourceTypeInfo@23@@Z:
+    mov rax, 053e100h
+    add rax, moduleOffset
+    jmp rax
+
 PUBLIC ?GetResource@ResourceManager@fnd@hh@@QEAAPEAVManagedResource@23@PEBDPEBUResourceTypeInfo@23@@Z
 ?GetResource@ResourceManager@fnd@hh@@QEAAPEAVManagedResource@23@PEBDPEBUResourceTypeInfo@23@@Z:
     mov rax, 053e620h
@@ -10592,6 +11000,12 @@ PUBLIC ?FFL_UnkFunc1@LevelManager@game@hh@@EEAAXXZ
 PUBLIC ?FFL_UnkFunc1@LevelManager@game@hh@@UEAAXXZ
 ?FFL_UnkFunc1@LevelManager@game@hh@@UEAAXXZ:
     mov rax, 053e7d0h
+    add rax, moduleOffset
+    jmp rax
+
+PUBLIC ?RemoveResourceListener@ResourceManager@fnd@hh@@QEAAXPEAVResourceListener@123@PEBUResourceTypeInfo@23@@Z
+?RemoveResourceListener@ResourceManager@fnd@hh@@QEAAXPEAVResourceListener@123@PEBUResourceTypeInfo@23@@Z:
+    mov rax, 053e830h
     add rax, moduleOffset
     jmp rax
 
@@ -17126,12 +17540,6 @@ PUBLIC ?assign@VariableString@ut@csl@@IEAAXPEAVIAllocator@fnd@3@PEBDH@Z
 PUBLIC ?c_str@VariableString@ut@csl@@QEBAPEBDXZ
 ?c_str@VariableString@ut@csl@@QEBAPEBDXZ:
     mov rax, 06c8a50h
-    add rax, moduleOffset
-    jmp rax
-
-PUBLIC ??0Text@SurfRide@@QEAA@PEAVImageCast@1@@Z
-??0Text@SurfRide@@QEAA@PEAVImageCast@1@@Z:
-    mov rax, 06c8ad0h
     add rax, moduleOffset
     jmp rax
 

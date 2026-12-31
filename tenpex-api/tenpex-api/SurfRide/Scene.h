@@ -11,8 +11,10 @@ namespace SurfRide
 		};
 
 		SRS_SCENE* sceneData;
-		Project* project;
+		void* unk0;
 		Camera camera;
+		unsigned int currentCameraIndex;
+		Project* project;
 		csl::ut::MoveArray<Layer*> layers;
 		uint32_t unk1;
 		csl::ut::Bitset<Flag> flags;

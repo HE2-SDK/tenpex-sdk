@@ -15,7 +15,6 @@ namespace SurfRide {
     class SliceCast : public Cast {
     public:
         SRS_SLICECAST* sliceCastData;
-        EPivotType pivotType;
         uint64_t qwordE0;
         Vector2 size;
         Color vertexColorTopLeft;
@@ -30,8 +29,7 @@ namespace SurfRide {
         static Vector2 CalcPivot(float width, float height, const SRS_SLICECAST& sliceCastData);
 
         virtual void* GetRuntimeTypeInfo() const override;
-        virtual bool UnkFunc2() override;
-        virtual void UnkFunc3() override;
+        virtual void Render(DrawInterface* drawInterface, void* uiRenderInfo) override;
         virtual void CalcTrackTypeWidth(float time, const SRS_TRACK* track) override;
         virtual void CalcTrackTypeHeight(float time, const SRS_TRACK* track) override;
         virtual void* GetCellProbably() const override;

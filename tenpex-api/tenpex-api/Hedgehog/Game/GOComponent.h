@@ -78,7 +78,6 @@ namespace hh::game
 		uint32_t nameHash;
 		uint32_t messageMask;
 		GOComponentClass* pStaticClass{};
-		Unk1 unknown43[3];
 
 		GOComponent(csl::fnd::IAllocator* pAllocator);
 		virtual ~GOComponent();

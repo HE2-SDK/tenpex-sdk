@@ -2,6 +2,7 @@
 
 namespace hh::game {
     class GOCTransform : public GOComponent {
+		int32_t unknown43[9];
         csl::ut::LinkListNode node;
         GOCTransform* parent;
         csl::ut::LinkList<GOCTransform> children;
